@@ -1,6 +1,6 @@
 # fugitive-difftool.nvim
 
-[![CI][status-png]][status]
+[![Nix build][status-png]][status]
 
 `fugitive-difftool.nvim` is a `neovim` plugin that complete `fugitive` 
 `difftool` integration. It allows you to compare two revisions of a repository 
@@ -55,6 +55,6 @@ changes. One can navigate through it with the created user commands.
 This worked is heavily based on code and comments found in [this issue][issue].
 
 [issue]: https://github.com/tpope/vim-fugitive/issues/132
-[status-png]: https://github.com/jecaro/fugitive-difftool.nvim/workflows/CI/badge.svg
-[status]: https://github.com/jecaro/fugitive-difftool.nvim/actions
+[status-png]: https://github.com/jecaro/fugitive-difftool.nvim/actions/workflows/nix-build.yml/badge.svg?branch=main
+[status]: https://github.com/jecaro/fugitive-difftool.nvim/actions/workflows/nix-build.yml
 
